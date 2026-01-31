@@ -1,5 +1,3 @@
-# Flood-change-detection-of-Amritsar-district-of-Punjab-India
-Flood / water-change detection for Amritsar (Punjab, India) using Sentinel-2 (NDWI + cloud masking) and Sentinel-1 (VV/VH backscatter change) by comparing dry season  vs monsoon season . Automated download via Copernicus Data Space/Sentinel Hub, preprocessing + change masks in Python, and final GIS-ready outputs checked in ArcMap.
 # Flood / Water Change Detection — Amritsar (Punjab, India)
 
 ## 1) Project Summary
